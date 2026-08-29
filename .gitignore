@@ -1,0 +1,10 @@
+# Never upload case texts or annotation dumps
+*.jsonl
+*.xlsx
+*.xls
+*.csv
+*.zip
+*.pdf
+__pycache__/
+.DS_Store
+Thumbs.db
